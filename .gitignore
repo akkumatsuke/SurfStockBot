@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/*.sqlite*
+data/*.db*
+*.log
+.DS_Store
+__MACOSX/
+/SurfStockBot/

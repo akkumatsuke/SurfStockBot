@@ -1,0 +1,2 @@
+После распаковки патча запусти bash cleanup_removed_files.sh.
+Он удалит старый services/excel_import.py.
